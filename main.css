@@ -1,0 +1,125 @@
+BODY {
+MARGIN: 0px; 
+PADDING: 0px;
+BACKGROUND: #808080;
+COLOR: #000000;
+} 
+
+A:link {background: none; color: maroon; text-decoration: underline; cursor: pointer;}
+A:visited {background: none; color: maroon; text-decoration: underline; cursor: pointer;}
+A:hover {background: none; color: red; text-decoration: underline; cursor: pointer;}
+A:active { background: none; color: red; background: underline; cursor: pointer;}
+
+.Global {
+WIDTH: 760px;
+HEIGHT: 100%;
+}
+
+.Global TD {
+VERTICAL-ALIGN: top;
+}
+
+.Header {
+WIDTH: 100%;
+HEIGHT: 65px;
+}
+
+.Header TD {
+BORDER: 0px;
+VERTICAL-ALIGN: top;
+TEXT-ALIGN: left;
+PADDING: 0px; 
+}
+
+.NavBar {
+WIDTH: 100%;
+HEIGHT: 27px;
+}
+
+.NavBar TD {
+BACKGROUND: url("goldline-gradient.gif") repeat;
+COLOR: inherit;
+FONT: 16px arial,sans-serif;
+PADDING: 0px 15px 0px 0px;
+TEXT-ALIGN: right;
+BORDER: 0px;
+VERTICAL-ALIGN: middle;
+}
+
+.NavBarMenu TD {
+BACKGROUND: none;
+COLOR: gray;
+FONT: 16px arial,sans-serif;
+PADDING: 0px 0px 0px 0px;
+BORDER: 0px;
+VERTICAL-ALIGN: middle;
+}
+
+.NavBarMenu TD A:link {background: none; color: #800000; text-decoration: none; cursor: pointer;}
+.NavBarMenu TD A:visited {background: none; color: #800000; text-decoration: none; cursor: pointer;}
+.NavBarMenu TD A:hover {background: none; color: #ff0000; text-decoration: overline; cursor: pointer;}
+.NavBarMenu TD A:active { background: none; color: #ff0000; background: none; cursor: pointer;}
+
+.Left {
+BACKGROUND: #ffffff;
+COLOR: inherit;
+}
+
+.Content {
+BACKGROUND: url('content-bg.gif') #ffffff no-repeat;
+COLOR: inherit;
+}
+
+.BoxStyle {
+BORDER: 1px solid #556d9b; 
+}
+
+.BoxStyle TD {
+BACKGROUND: #fbf8dd;
+COLOR: inherit;
+PADDING: 0px;
+TEXT-ALIGN: center;
+BORDER: 0px;
+}
+
+.HeadingStyle {
+BACKGROUND: none;
+COLOR: #000000;
+FONT: bold 20px arial,sans-serif;
+}
+
+P {
+FONT: 13px arial,sans-serif;
+}
+
+.Padded {
+PADDING: 15px;
+}
+
+.SmallFont {
+FONT: 13px arial,sans-serif;
+}
+
+.MedFontBold {
+FONT: bold 15px arial,sans-serif;
+}
+
+.SmallFont TD {
+FONT: 13px arial,sans-serif;
+}
+
+.MedFontBold TD {
+FONT: bold 15px arial,sans-serif;
+}
+
+.Footer {
+BACKGROUND: url("goldline-gradient.gif");
+COLOR: #000000;
+FONT: 13px arial,sans-serif;
+HEIGHT: 27px;
+TEXT-ALIGN: center;
+}
+
+
+
+
